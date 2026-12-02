@@ -1,6 +1,6 @@
 # Advent of Code 2026 in Typescript
 
-![AoC 2026 badge](https://img.shields.io/badge/AoC%202026-2%2F24-yellow)
+![AoC 2026 badge](https://img.shields.io/badge/AoC%202026-4%2F24-yellow)
 
 2026 fork of original code for AoC 2021 from atme: https://github.com/atme/advent-of-code-2021
 
